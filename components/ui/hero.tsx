@@ -30,7 +30,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <div className="relative w-full h-[200vh]">
+    <div className="relative w-full h-[calc(100vh-150px)]">
       {/* Slides */}
       {slides.map((slide, index) => (
         <div
